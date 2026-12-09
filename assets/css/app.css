@@ -380,3 +380,5 @@ html.theme-fade *{transition:background-color .5s,color .5s,border-color .5s!imp
 .sc-facts .v{font-weight:800;font-size:16px;margin:4px 0}
 .sc-facts .rank .v{font-size:28px}
 .sc-chips{display:flex;flex-wrap:wrap;gap:8px}
+
+.seal-miss{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:6px 10px;margin:2px 0 4px;border-radius:10px;font-size:12.5px;background:rgba(var(--gold-rgb),.1);border:1px dashed rgba(var(--gold-rgb),.45)}
