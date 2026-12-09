@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة إدارة وتوثيق الشواهد — ثانوية العمرية الأهلية</title>
+<link rel="icon" href="assets/brand/omariah.png">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("mwsec.theme2")||"daylight"}catch(e){}</script>
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="assets/css/factory.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo-chip"><img src="assets/brand/omariah.png" alt="مدارس العمرية الأهلية"></div>
+    <div><h1>لوحة إدارة وتوثيق الشواهد · المرحلة الثانوية</h1><small>فريق الجودة · ثانوية العمرية الأهلية (بنين) — سكاكا</small></div>
+  </div>
+  <div class="spacer"></div>
+  <div id="modePill"></div>
+  <div class="overall-mini" id="overallMini"></div>
+  <button class="btn" id="btnRules">القواعد الملزمة</button>
+  <button class="btn" id="btnSettings">الإعدادات والربط</button>
+  <a class="btn teal" href="showcase.html">بوابة العرض ←</a>
+</header>
+
+<div class="fx-wrap">
+  <section class="std-tiles" id="tiles"></section>
+  <main class="fx" id="fxScroll">
+    <section class="std-panel">
+      <div class="std-block" id="stdHead"></div>
+      <div class="fx-search">
+        <input class="input" id="q" placeholder="ابحث في مؤشرات هذا المعيار برقم المؤشر أو كلمة من اسمه…" autocomplete="off">
+        <div class="fx-filters" id="filters">
+          <button class="chip on" data-f="all">الكل</button>
+          <button class="chip" data-f="has">فيه شواهد</button>
+          <button class="chip" data-f="none">بلا شواهد</button>
+        </div>
+      </div>
+      <div class="ind-grid" id="list"></div>
+    </section>
+    <section class="fx-main" id="main"></section>
+  </main>
+</div>
+
+<script src="vendor/pdf-lib.min.js"></script>
+<script src="vendor/pdf.min.js"></script>
+<script src="vendor/pdf.worker.min.js"></script>
+<script src="vendor/pdf-std-fonts.js"></script>
+<script src="data/standards.js"></script>
+<script src="assets/js/brand.js"></script>
+<script src="assets/js/brand-seal.js"></script>
+<script src="assets/js/local-config.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/pdfkit.js"></script>
+<script src="assets/js/settings.js"></script>
+<script src="assets/js/stamper.js"></script>
+<script src="assets/js/importer.js"></script>
+<script src="assets/js/organizer.js"></script>
+<script src="assets/js/factory.js"></script>
+<script src="assets/js/theme.js"></script>
+</body>
+</html>
