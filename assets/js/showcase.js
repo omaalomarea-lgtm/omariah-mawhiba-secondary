@@ -291,7 +291,7 @@
         D.all = on; $('dkStage').classList.toggle('scroll', on); $('dkScroll').classList.toggle('hidden', !on); $('dkPage').classList.toggle('hidden', on);
         $('dkAll').classList.toggle('primary', on); $('dkAll').textContent = on ? '📄 صفحة صفحة' : '📜 كل الملفات';
         if (on) { buildScroll(); $('dkCnt').textContent = 'كل الملفات · مرّر بعجلة الماوس'; } else { if (io) io.disconnect(); $('dkScroll').innerHTML = ''; draw(); }
-        localStorage.setItem('mw.scrollAll', on ? '1' : '');
+        localStorage.setItem('mwsec.scrollAll', on ? '1' : '');
       }
       $('dkAll').onclick = () => setAll(!D.all);
       async function step(dir) {
@@ -322,7 +322,7 @@
       evState.redraw = () => draw();
       evState.viewer = { destroy() { if (io) io.disconnect(); ro.disconnect(); D.tok++; document.removeEventListener('keydown', onKey); evState.deck = null; } };
       if (evId) { const k = secs.findIndex(x => x.ev && x.ev.id === evId); if (k > 0) D.k = k; }
-      if (localStorage.getItem('mw.scrollAll')) { rw = $('dkStage').clientWidth; setAll(true); } else draw();
+      if (localStorage.getItem('mwsec.scrollAll')) { rw = $('dkStage').clientWidth; setAll(true); } else draw();
     }
   }
 
@@ -333,7 +333,7 @@
     document.getElementById('btnPresent').textContent = on ? 'إنهاء وضع العرض' : 'وضع العرض للجنة';
     if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => { });
     if (!on && document.fullscreenElement) document.exitFullscreen().catch(() => { });
-    localStorage.setItem('mw.present', on ? '1' : '');
+    localStorage.setItem('mwsec.present', on ? '1' : '');
   }
   document.getElementById('btnPresent').onclick = () => togglePresent();
   document.addEventListener('keydown', e => {
@@ -347,7 +347,7 @@
   document.getElementById('nav').onclick = e => { const a = e.target.closest('[data-v]'); if (a) go(a.dataset.v); };
   view.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go); });
   document.getElementById('btnSettings').onclick = () => Settings.open();
-  if (localStorage.getItem('mw.present')) document.body.classList.add('present'), document.getElementById('btnPresent').textContent = 'إنهاء وضع العرض';
+  if (localStorage.getItem('mwsec.present')) document.body.classList.add('present'), document.getElementById('btnPresent').textContent = 'إنهاء وضع العرض';
 
   window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h !== current && ['welcome', 'cockpit', 'school', 'visits', 'evidence'].includes(h)) go(h); });
   // الزائر (بلا رمز إدارة) لا يرى أدوات الإدارة

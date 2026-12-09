@@ -323,8 +323,8 @@
     lilac:  { name: 'بنفسجي هادئ',   head: ['#f1edfb', '#e4dcf7'], accent: '#7c62c9', label: '#685b8f', stdc: '#5b45a8', stdt: '#2f2463', code: '#5b45a8', mark: '#5b45a8', foot: '#f3f0fb', footTxt: '#5e5285', page: '#ffffff' },
     pearl:  { name: 'أبيض بسيط',     head: ['#ffffff', '#ffffff'], accent: '#0b2a5b', label: '#6b768f', stdc: '#0b2a5b', stdt: '#1d2740', code: '#0b2a5b', mark: '#0b2a5b', foot: '#ffffff', footTxt: '#6b768f', page: '#ffffff', line: true }
   };
-  const divTheme = () => { const k = localStorage.getItem('mw.divTheme'); return DIV_THEMES[k] ? k : 'navy'; };
-  const setDivTheme = k => { if (DIV_THEMES[k]) localStorage.setItem('mw.divTheme', k); };
+  const divTheme = () => { const k = localStorage.getItem('mwsec.divTheme'); return DIV_THEMES[k] ? k : 'navy'; };
+  const setDivTheme = k => { if (DIV_THEMES[k]) localStorage.setItem('mwsec.divTheme', k); };
 
   // ─── صفحة فاصل المؤشر (المعيار + رقم المؤشر واسمه فقط) ─────────────
   async function dividerCanvas(ind, items, o) {
